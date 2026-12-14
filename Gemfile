@@ -50,4 +50,4 @@ end
 
 gem "rack-cors", "~> 3.0"
 
-gem "faraday", "~> 2.15"
+gem "faraday", "~> 2.16"
